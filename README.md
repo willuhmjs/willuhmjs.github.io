@@ -1,6 +1,6 @@
 # willuhmjs.github.io
 
-This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-12T14:16:39.429Z 
+This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-13T12:40:20.289Z 
 
 ## Repositories
 - [forgetti (20)](https://github.com/willuhmjs/forgetti) ([homepage](https://willuhmjs.github.io/forgetti/)) - Forget about 3D printer spaghetti with Forgetti, an alternative to traditional 3D print failure detection software.
@@ -59,7 +59,6 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [Universus (1)](https://github.com/willuhmjs/Universus)  - Universus is a website that allows users to download any YouTube video.
 - [v12-discord-bot-template (1)](https://github.com/willuhmjs/v12-discord-bot-template)  - v12-discord-bot-template is a comprehensively-commented Discord bot template that includes a command handler to help manage commands.
 - [webpage-1 (1)](https://github.com/willuhmjs/webpage-1) ([homepage](https://leodog896.com)) - My personal site
-- [website (1)](https://github.com/willuhmjs/website)  - My personal website, based on Astro Nano.
 - [2025-Spring-CS330-Inventory-LL (0)](https://github.com/willuhmjs/2025-Spring-CS330-Inventory-LL)  - No description provided.
 - [2025-Spring-CS330-Java-Inventory-OOP-5 (0)](https://github.com/willuhmjs/2025-Spring-CS330-Java-Inventory-OOP-5)  - No description provided.
 - [adhdtrap (0)](https://github.com/willuhmjs/adhdtrap)  - Welcome to the Internet!
@@ -109,6 +108,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [notewriter (0)](https://github.com/willuhmjs/notewriter)  - No description provided.
 - [opensource-website (0)](https://github.com/willuhmjs/opensource-website) ([homepage](https://opensource.twitter.dev)) - Twitter's open source website, identifying projects we've released, organizations we support, and the work we do to support open source.
 - [paseo (0)](https://github.com/willuhmjs/paseo) ([homepage](https://paseo.sh)) - Orchestrate multiple coding agents from desktop and mobile
+- [passphrase (0)](https://github.com/willuhmjs/passphrase)  - Diceware passphrases with taste: 6,842 audited everyday words, four offline-enforced distinctness gates, measured entropy, zero network at runtime
 - [printpuck (0)](https://github.com/willuhmjs/printpuck)  - Round ESP32-S3 desk display for Bambu Lab printers - bare-metal Rust, local MQTT, no cloud
 - [PrintSphere (0)](https://github.com/willuhmjs/PrintSphere) ([homepage](https://github.com/cptkirki/PrintSphere)) - Round ESP32-S3 printer companion for Bambu Lab: live status, progress ring, camera snapshots, cloud + LAN sync, with touch on a circular display.
 - [publicdb (0)](https://github.com/willuhmjs/publicdb) ([homepage](https://publicdb.vercel.app)) - An open-source demonstration and implementation of a public RSA encrypted key-value database.
@@ -126,6 +126,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [trs (0)](https://github.com/willuhmjs/trs)  - A command-line utility to safely manage file deletion by using a trash folder instead of permanently deleting files.
 - [Ulauncher (0)](https://github.com/willuhmjs/Ulauncher) ([homepage](https://ulauncher.io)) - Feature rich application Launcher for Linux
 - [vaim-toy-problem (0)](https://github.com/willuhmjs/vaim-toy-problem)  - Trying to create a VAIM neural network
+- [website (0)](https://github.com/willuhmjs/website)  - My personal website, based on Astro Nano.
 - [wifi-remote (0)](https://github.com/willuhmjs/wifi-remote)  - No description provided.
 - [wordle-spoiler (0)](https://github.com/willuhmjs/wordle-spoiler)  - No description provided.
 - [xmltv-data (0)](https://github.com/willuhmjs/xmltv-data)  - get xmltvdata from tvtv.us 
