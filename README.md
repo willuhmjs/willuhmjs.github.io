@@ -1,6 +1,6 @@
 # willuhmjs.github.io
 
-This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-14T13:20:34.781Z 
+This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-15T19:03:55.818Z 
 
 ## Repositories
 - [forgetti (20)](https://github.com/willuhmjs/forgetti) ([homepage](https://willuhmjs.github.io/forgetti/)) - Forget about 3D printer spaghetti with Forgetti, an alternative to traditional 3D print failure detection software.
@@ -125,7 +125,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [trs (0)](https://github.com/willuhmjs/trs)  - A command-line utility to safely manage file deletion by using a trash folder instead of permanently deleting files.
 - [Ulauncher (0)](https://github.com/willuhmjs/Ulauncher) ([homepage](https://ulauncher.io)) - Feature rich application Launcher for Linux
 - [vaim-toy-problem (0)](https://github.com/willuhmjs/vaim-toy-problem)  - Trying to create a VAIM neural network
-- [website (0)](https://github.com/willuhmjs/website)  - My personal website, based on Astro Nano.
+- [website (0)](https://github.com/willuhmjs/website) ([homepage](https://willuhmjs.com)) - My personal website, based on Astro Nano.
 - [wifi-remote (0)](https://github.com/willuhmjs/wifi-remote)  - No description provided.
 - [wordle-spoiler (0)](https://github.com/willuhmjs/wordle-spoiler)  - No description provided.
 - [xmltv-data (0)](https://github.com/willuhmjs/xmltv-data)  - get xmltvdata from tvtv.us 
