@@ -1,6 +1,6 @@
 # willuhmjs.github.io
 
-This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-26T05:17:07.902Z 
+This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-27T05:02:33.543Z 
 
 ## Repositories
 - [forgetti (20)](https://github.com/willuhmjs/forgetti) ([homepage](https://willuhmjs.github.io/forgetti/)) - Forget about 3D printer spaghetti with Forgetti, an alternative to traditional 3D print failure detection software.
@@ -72,6 +72,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [bb (0)](https://github.com/willuhmjs/bb) ([homepage](https://getbb.app)) - The agent IDE that builds itself
 - [bible-web (0)](https://github.com/willuhmjs/bible-web)  - A self-hosted Bible reader with modern styling
 - [bucardo_docker_image (0)](https://github.com/willuhmjs/bucardo_docker_image)  - Ubuntu-based Bucardo image for Docker Containers
+- [CachyOS-PKGBUILDS (0)](https://github.com/willuhmjs/CachyOS-PKGBUILDS) ([homepage](https://cachyos.org)) - PKGBUILDs for CachyOS
 - [canvas-outline-notes (0)](https://github.com/willuhmjs/canvas-outline-notes)  - No description provided.
 - [captioner (0)](https://github.com/willuhmjs/captioner) ([homepage](https://willuhmjs.github.io/captioner/)) - No description provided.
 - [chatgo (0)](https://github.com/willuhmjs/chatgo)  - Self-hosted AI chat webapp in a single Go binary — ChatGPT-style UI, multi-user, OIDC + TOTP, knowledge bases, <128MiB RAM
@@ -99,6 +100,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [iris (0)](https://github.com/willuhmjs/iris)  - detroit become sveltekit
 - [irremote-gpt (0)](https://github.com/willuhmjs/irremote-gpt)  - No description provided.
 - [jellyfin-live (0)](https://github.com/willuhmjs/jellyfin-live)  - No description provided.
+- [keybr-tui (0)](https://github.com/willuhmjs/keybr-tui) ([homepage](https://y0sif.github.io/keybr-tui/)) - Adaptive TUI typing trainer in Rust, bringing keybr.com's algorithm to your terminal. Offline touch-typing practice that imports your keybr.com data export.
 - [KP3S-Klipper (0)](https://github.com/willuhmjs/KP3S-Klipper)  - KP3S and KP3S Pro Klipper config files for mainsail.
 - [libredev (0)](https://github.com/willuhmjs/libredev)  - Self-hosted development environments
 - [lilcaeser (0)](https://github.com/willuhmjs/lilcaeser)  - No description provided.
