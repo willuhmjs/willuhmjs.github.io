@@ -1,6 +1,6 @@
 # willuhmjs.github.io
 
-This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-27T05:02:33.543Z 
+This is an auto generated list of my repositories. Check out [https://willuhmjs.com](https://willuhmjs.com). Last updated 2026-12-28T05:36:46.295Z 
 
 ## Repositories
 - [forgetti (20)](https://github.com/willuhmjs/forgetti) ([homepage](https://willuhmjs.github.io/forgetti/)) - Forget about 3D printer spaghetti with Forgetti, an alternative to traditional 3D print failure detection software.
@@ -23,6 +23,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [void (2)](https://github.com/willuhmjs/void)  - A simple authentication gateway written in SvelteKit
 - [alex-ollama (1)](https://github.com/willuhmjs/alex-ollama)  - llama voice assistant in the browser
 - [AlphaAndOmega (1)](https://github.com/willuhmjs/AlphaAndOmega) ([homepage](https://willuhm-js.github.io/AlphaAndOmega)) - A web art project showcasing the power of the Alpha and the Omega.
+- [bible-web (1)](https://github.com/willuhmjs/bible-web)  - A self-hosted Bible reader with modern styling
 - [BlogGPT (1)](https://github.com/willuhmjs/BlogGPT)  - A tech blog with articles written by OpenAI's GPT-3 model.
 - [buzzword (1)](https://github.com/willuhmjs/buzzword) ([homepage](https://willuhmjs.github.io/buzzword/)) - FBLA Business Management
 - [co-authored-by (1)](https://github.com/willuhmjs/co-authored-by) ([homepage](https://leodog896.github.io/co-authored-by/)) - generate co-authored-by descriptions & emails for authors
@@ -64,13 +65,13 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [adhdtrap (0)](https://github.com/willuhmjs/adhdtrap)  - Welcome to the Internet!
 - [aesjson.db (0)](https://github.com/willuhmjs/aesjson.db)  - An implementation of a key-value JSON database with AES encryption.
 - [android_kernel_google_marlin (0)](https://github.com/willuhmjs/android_kernel_google_marlin)  - No description provided.
+- [android_kernel_oneplus_sm8150 (0)](https://github.com/willuhmjs/android_kernel_oneplus_sm8150)  - No description provided.
 - [anniversary (0)](https://github.com/willuhmjs/anniversary) ([homepage](https://willuhmjs.github.io/anniversary/)) - Keep track of anniversaries for important dates, such as birthdays and relationship milestones.
 - [archconfig (0)](https://github.com/willuhmjs/archconfig)  - No description provided.
 - [aws-s3-demo (0)](https://github.com/willuhmjs/aws-s3-demo) ([homepage](https://willuhmjs.github.io/aws-s3-demo/)) - No description provided.
 - [bambuddy (0)](https://github.com/willuhmjs/bambuddy) ([homepage](http://bambuddy.cool/)) - Your Bambu Lab. No Cloud. Your Rules.  Self-hosted command center for Bambu Lab — from one A1 to an entire print farm. 
 - [bambuddy-wiki (0)](https://github.com/willuhmjs/bambuddy-wiki) ([homepage](http://wiki.bambuddy.cool/)) - Wiki for Bambuddy - https://github.com/maziggy/bambuddy
 - [bb (0)](https://github.com/willuhmjs/bb) ([homepage](https://getbb.app)) - The agent IDE that builds itself
-- [bible-web (0)](https://github.com/willuhmjs/bible-web)  - A self-hosted Bible reader with modern styling
 - [bucardo_docker_image (0)](https://github.com/willuhmjs/bucardo_docker_image)  - Ubuntu-based Bucardo image for Docker Containers
 - [CachyOS-PKGBUILDS (0)](https://github.com/willuhmjs/CachyOS-PKGBUILDS) ([homepage](https://cachyos.org)) - PKGBUILDs for CachyOS
 - [canvas-outline-notes (0)](https://github.com/willuhmjs/canvas-outline-notes)  - No description provided.
@@ -117,6 +118,7 @@ This is an auto generated list of my repositories. Check out [https://willuhmjs.
 - [relaypoint (0)](https://github.com/willuhmjs/relaypoint)  - Self-hosted digital signage platform: manage displays, upload content, and broadcast presentations in real time over WebSockets.
 - [rickhider (0)](https://github.com/willuhmjs/rickhider) ([homepage](https://rickhider.vercel.app)) - Rickroll your friends by decieving them with custom metadata.
 - [rivals-loss (0)](https://github.com/willuhmjs/rivals-loss)  - No description provided.
+- [rtl8188eus (0)](https://github.com/willuhmjs/rtl8188eus)  - RealTek RTL8188eus WiFi driver with monitor mode & frame injection support
 - [rust-hell (0)](https://github.com/willuhmjs/rust-hell)  - I'm doing rustlings
 - [scannable (0)](https://github.com/willuhmjs/scannable) ([homepage](https://leodog896.github.io/scannable/)) - QR code generation for a modern web
 - [smartbot (0)](https://github.com/willuhmjs/smartbot)  - LLM-controlled Discord bot: a Qwen (or any OpenAI-compatible) agent that manages your server through discord-mcp
